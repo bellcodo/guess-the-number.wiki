@@ -16,6 +16,7 @@
 * The random.randint() function
 
 > While Python includes many built-in functions, some functions exist in separate programs called modules. You can use these functions by importing their modules into your program with an import statement.
+
 `import random`
 
 
